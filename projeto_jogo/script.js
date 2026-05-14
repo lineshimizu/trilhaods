@@ -53,7 +53,7 @@ const perguntas = [
     },
 
     {
-        pergunta: "Qual destes equipamentos costuma consumir mais energia?",
+        pergunta: "Quais destes equipamentos costuma consumir mais energia?",
         alternativas: ["Geladeira", "Celular", "Notebook", "Ventilador"],
         correta: "Geladeira"  
     },
